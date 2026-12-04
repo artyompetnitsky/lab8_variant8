@@ -40,6 +40,14 @@
 
 ---
 
+## Сборка
+
+```
+cl /EHsc /std:c++17 task1_warehouse.cpp
+```
+
+---
+
 https://github.com/artyompetnitsky/lab8_variant8
 
 Автор: Artyom Petnitsky
